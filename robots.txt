@@ -1,2 +1,4 @@
+# Prepend ai.robots.txt above this line.
+
 Sitemap: https://www.jamesdonnell.com/sitemap.xml
 
